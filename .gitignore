@@ -1,0 +1,20 @@
+# Do not upload backend source/config
+backend/
+
+# Sensitive environment/config files
+**/.env
+**/.env.*
+**/application.properties
+**/*secret*
+**/*secrets*
+
+# Dependencies and build outputs
+node_modules/
+**/node_modules/
+**/dist/
+**/build/
+
+# Editor/system files
+.vscode/
+.DS_Store
+Thumbs.db
